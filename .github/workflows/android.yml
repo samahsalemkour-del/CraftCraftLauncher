@@ -22,7 +22,7 @@ jobs:
           java-version: '17'
 
       - name: Donner les permissions
-        run: chmod +x gradlew
+        run: chmod +x ./gradlew
 
       - name: Construire le APK
         run: ./gradlew assembleDebug
